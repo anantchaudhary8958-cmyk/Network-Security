@@ -1,0 +1,9 @@
+numpy 
+flask 
+pandas 
+seaborn 
+matplotlib
+scikit-learn
+pymongo
+certifi
+-e .

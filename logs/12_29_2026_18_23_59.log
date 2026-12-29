@@ -1,0 +1,13 @@
+[ 2026-12-29 18:24:08,003 ] 28 root - INFO - >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+[ 2026-12-29 18:24:08,004 ] 14 root - INFO - initiating Data
+[ 2026-12-29 18:24:08,004 ] 147 root - INFO - Initiating data ingestion
+[ 2026-12-29 18:24:08,004 ] 40 root - INFO - Exporting collection NetworkData from database MLOPS as dataframe
+[ 2026-12-29 18:24:12,630 ] 60 root - INFO - Dataframe shape: (22110, 32)
+[ 2026-12-29 18:24:12,636 ] 63 root - INFO - Dropping column _id
+[ 2026-12-29 18:24:12,655 ] 77 root - INFO - Exporting data into feature store
+[ 2026-12-29 18:24:12,930 ] 88 root - INFO - Data exported to feature store: Artifcats\12_29_2026_18_23_59\data_ingestion\feature_store\phisingData.csv
+[ 2026-12-29 18:24:12,930 ] 103 root - INFO - Splitting data into train and test
+[ 2026-12-29 18:24:13,005 ] 111 root - INFO - Data split into train and test
+[ 2026-12-29 18:24:13,007 ] 119 root - INFO - Exporting train data to Artifcats\12_29_2026_18_23_59\data_ingestion\ingested\train.csv
+[ 2026-12-29 18:24:13,227 ] 129 root - INFO - Exporting test data to Artifcats\12_29_2026_18_23_59\data_ingestion\ingested\test.csv
+[ 2026-12-29 18:24:13,328 ] 161 root - INFO - Data ingestion completed

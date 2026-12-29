@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: MLOPs-Project
+Version: 0.0.1
+Author: Anant_-chaudhary
+Author-email: anantchaudhary8958@gmail.com
+Requires-Dist: numpy
+Requires-Dist: flask
+Requires-Dist: pandas
+Requires-Dist: seaborn
+Requires-Dist: matplotlib
+Requires-Dist: scikit-learn
+Requires-Dist: pymongo
+Requires-Dist: certifi
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-dist
