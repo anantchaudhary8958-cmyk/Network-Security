@@ -11,6 +11,8 @@ Requires-Dist: matplotlib
 Requires-Dist: scikit-learn
 Requires-Dist: pymongo
 Requires-Dist: certifi
+Requires-Dist: spicy
+Requires-Dist: pyaml
 Dynamic: author
 Dynamic: author-email
 Dynamic: requires-dist

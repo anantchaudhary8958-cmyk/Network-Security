@@ -6,4 +6,6 @@ matplotlib
 scikit-learn
 pymongo
 certifi
+scipy
+pyaml
 -e .

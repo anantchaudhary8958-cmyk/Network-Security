@@ -16,7 +16,7 @@ mongo_url = os.getenv("uri")
 from networksecurity.entity.config_entity import DataIngestionConfig
 from tools.exception import CustomException
 from tools.logger import logging
-from networksecurity.entity.artifacts_config import ArtifactsConfig
+from networksecurity.entity.artifacts_config import DataIngestionArtifacts
 
 
 # Initiating the class for data ingestion
@@ -160,7 +160,7 @@ class DataIngestion:
 
             logging.info("Data ingestion completed")
 
-            data_ingestion_artifacts = ArtifactsConfig(
+            data_ingestion_artifacts = DataIngestionArtifacts(
                 feature_store_file_path=self.data_ingestion_config.feature_store_file_path,
                 training_file_path=self.data_ingestion_config.training_file_path,
                 testing_file_path=self.data_ingestion_config.testing_file_path
