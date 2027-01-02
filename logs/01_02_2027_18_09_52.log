@@ -1,0 +1,37 @@
+[ 2027-01-02 18:10:07,108 ] 28 root - INFO - >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Ingestion <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+[ 2027-01-02 18:10:07,108 ] 17 root - INFO - initiating Data
+[ 2027-01-02 18:10:07,108 ] 147 root - INFO - Initiating data ingestion
+[ 2027-01-02 18:10:07,108 ] 40 root - INFO - Exporting collection NetworkData from database MLOPS as dataframe
+[ 2027-01-02 18:10:10,711 ] 60 root - INFO - Dataframe shape: (22110, 32)
+[ 2027-01-02 18:10:10,727 ] 63 root - INFO - Dropping column _id
+[ 2027-01-02 18:10:10,747 ] 77 root - INFO - Exporting data into feature store
+[ 2027-01-02 18:10:10,983 ] 88 root - INFO - Data exported to feature store: Artifcats\01_02_2027_18_09_52\data_ingestion\feature_store\phisingData.csv
+[ 2027-01-02 18:10:10,983 ] 103 root - INFO - Splitting data into train and test
+[ 2027-01-02 18:10:11,064 ] 111 root - INFO - Data split into train and test
+[ 2027-01-02 18:10:11,066 ] 119 root - INFO - Exporting train data to Artifcats\01_02_2027_18_09_52\data_ingestion\ingested\train.csv
+[ 2027-01-02 18:10:11,299 ] 129 root - INFO - Exporting test data to Artifcats\01_02_2027_18_09_52\data_ingestion\ingested\test.csv
+[ 2027-01-02 18:10:11,345 ] 161 root - INFO - Data ingestion completed
+[ 2027-01-02 18:10:11,792 ] 21 root - INFO - validating Data
+[ 2027-01-02 18:10:11,794 ] 76 root - INFO - initiating data validation
+[ 2027-01-02 18:10:12,167 ] 79 root - INFO - validating number of columns in train and test data
+[ 2027-01-02 18:10:12,167 ] 31 root - INFO - required number of columns: 31
+[ 2027-01-02 18:10:12,167 ] 32 root - INFO - dataframe has columns:31
+[ 2027-01-02 18:10:12,167 ] 34 root - INFO - result of  column funcion is True
+[ 2027-01-02 18:10:12,167 ] 31 root - INFO - required number of columns: 31
+[ 2027-01-02 18:10:12,167 ] 32 root - INFO - dataframe has columns:31
+[ 2027-01-02 18:10:12,169 ] 34 root - INFO - result of  column funcion is True
+[ 2027-01-02 18:10:12,169 ] 82 root - INFO - validating number of numerical columns in train and test data
+[ 2027-01-02 18:10:12,169 ] 41 root - INFO - required number of numerical columns: 31
+[ 2027-01-02 18:10:12,171 ] 42 root - INFO - dataframe has numerical columns:31
+[ 2027-01-02 18:10:12,171 ] 44 root - INFO - result of nmeric colum funcion is True
+[ 2027-01-02 18:10:12,171 ] 41 root - INFO - required number of numerical columns: 31
+[ 2027-01-02 18:10:12,173 ] 42 root - INFO - dataframe has numerical columns:31
+[ 2027-01-02 18:10:12,173 ] 44 root - INFO - result of nmeric colum funcion is True
+[ 2027-01-02 18:10:12,173 ] 86 root - INFO - checking drift report between train and test data
+[ 2027-01-02 18:10:12,675 ] 88 root - INFO - drift status is True
+[ 2027-01-02 18:10:13,189 ] 98 root - INFO - data validation completed successfully
+[ 2027-01-02 18:10:13,189 ] 26 root - INFO - transfromingData
+[ 2027-01-02 18:10:13,189 ] 44 root - INFO - >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Data Transformation <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+[ 2027-01-02 18:10:13,355 ] 48 root - INFO - Train and Test Data Read Successfully
+[ 2027-01-02 18:10:13,355 ] 49 root - INFO - Getting Transformed Object
+[ 2027-01-02 18:10:13,355 ] 30 root - INFO - Enter The Work for To initializing Object from Function
